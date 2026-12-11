@@ -106,3 +106,6 @@
   * [Compatibility with the products picked up during the visits](my-depots/compatibility-with-the-products-picked-up-during-the-visits.md)
   * [Loading/Unloading duration per unit](my-depots/loading-unloading-duration-per-unit.md)
   * [Quantity](my-depots/quantity.md)
+  * [Max Consecutive Depots](my-depots/max-consecutive-depots.md)
+  * [Default Dock Count](my-depots/default-dock-count.md)
+  * [Default Dock Slot Duration](my-depots/default-dock-slot-duration.md)
